@@ -3,7 +3,7 @@
 Aimtrainer für Valorant – läuft komplett im Browser (eine HTML-Datei, Three.js via CDN).
 
 - Modi: Gridshot, Flick, Microflick, Tracking, Headshot-Bots, Reaktion
-- Reaktionstest (5 Runden, Warte auf Grün): Rekord, Konstanz und Vergleich mit dem Weltschnitt (Human Benchmark: Median 273 ms, Ø 284 ms)
+- Reaktionstest (5 Runden, Warte auf Grün): zwei Rekorde (bester Durchlauf-Schnitt und schnellster Einzelklick), Konstanz und Vergleich mit dem Weltschnitt (Human Benchmark: Median 273 ms, Ø 284 ms)
 - Valorant-Sensitivität (0,07° pro Count), eDPI & cm/360°-Rechner, FOV 103°
 - Anpassbares Fadenkreuz, Highscores (lokal im Browser)
 
