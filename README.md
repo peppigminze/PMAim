@@ -12,5 +12,7 @@ Aimtrainer für Valorant – läuft komplett im Browser (eine HTML-Datei, Three.
 
 Steuerung: Esc = Pause, R = Neustart.
 
+`pm-kit.js` und `pm-setup.js` liefern die gemeinsame peppigminze-Leiste (Rück-Link zum Hub, Ton, Anleitung), die alle Spiele auf peppigminze.com teilen.
+
 ## Sensitivität
 Yaw pro Maus-Count = 0,07° × Valorant-Sens × Trainer-DPI ÷ Counts pro Zoll, die im Browser ankommen. Die Trainer-DPI wird so simuliert; die Browser-Skalierung wird automatisch erkannt. „Maus kalibrieren“ (10-cm-Lineal-Test) misst die Counts pro Zoll exakt.
