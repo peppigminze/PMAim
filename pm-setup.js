@@ -28,7 +28,7 @@
       text: '#ece8e1',
       muted: '#8b97a5',
       accent: '#ff4655',
-      onAccent: '#ffffff',
+      onAccent: '#0b1219', // Weiss auf #ff4655 hätte nur 3.4:1
       line: '#243445',
       lineStrong: 'rgba(255, 70, 85, 0.55)',
       font: "'Rajdhani', 'Segoe UI', system-ui, sans-serif",
